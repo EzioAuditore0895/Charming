@@ -1,0 +1,15 @@
+<section class="products section-pad" id="productos" aria-labelledby="products-title">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow"><span class="eyebrow-line"></span> PEQUEÑAS COSAS, GRANDES SONRISAS</p>
+      <h2 id="products-title">Elegí algo que<br><em>se sienta tuyo.</em></h2>
+    </div>
+    <p class="section-intro">Cada pieza puede tener tus colores, tu idea y ese detalle que la hace irrepetible.</p>
+  </div>
+  <div class="product-grid">
+    @for (product of products; track product.id) {
+      <app-product-card [product]="product" [consultationUrl]="consultationUrl(product.name)" />
+    }
+  </div>
+  <p class="catalog-note"><span aria-hidden="true">✳</span> ¿Tenés otra idea? También nos encanta crear desde cero.</p>
+</section>

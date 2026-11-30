@@ -1,0 +1,11 @@
+<article class="product-card">
+  <a class="product-image" href="#contacto" [attr.aria-label]="'Consultar por ' + product().name">
+    <img [src]="product().image" [alt]="product().imageAlt" loading="lazy" decoding="async">
+    <span class="product-label">{{ product().label }}</span>
+    <span class="product-arrow" aria-hidden="true">↗</span>
+  </a>
+  <div class="product-info">
+    <div><h3>{{ product().name }}</h3><p>{{ product().description }}</p></div>
+    <a class="product-link" [href]="consultationUrl()" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'Consultar por WhatsApp sobre ' + product().name">+</a>
+  </div>
+</article>

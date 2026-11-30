@@ -1,0 +1,22 @@
+<header class="site-header">
+  <nav class="nav-shell" aria-label="Navegación principal">
+    <a class="brand" href="#inicio" aria-label="Charming, ir al inicio" (click)="closeMenu()">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 34 34" fill="none"><path d="M17 2.5 20.7 13.3 31.5 17l-10.8 3.7L17 31.5l-3.7-10.8L2.5 17l10.8-3.7L17 2.5Z" stroke="currentColor" stroke-width="1.25"/><circle cx="27.5" cy="6.5" r="2" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-name">Charming<span>.</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" [attr.aria-expanded]="menuOpen()" aria-controls="primary-menu" [attr.aria-label]="menuOpen() ? 'Cerrar menú de navegación' : 'Abrir menú de navegación'" (click)="toggleMenu()">
+      <span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="primary-menu" [class.is-open]="menuOpen()">
+      <a href="#historia" (click)="closeMenu()">Nosotras</a>
+      <a href="#productos" (click)="closeMenu()">Productos</a>
+      <a href="#galeria" (click)="closeMenu()">Galería</a>
+      <a href="#proceso" (click)="closeMenu()">Cómo funciona</a>
+      <a class="nav-cta" [href]="orderUrl" target="_blank" rel="noopener noreferrer" (click)="closeMenu()">Hablemos <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>

@@ -1,0 +1,60 @@
+import { Product } from '../models/product.model';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'tazas',
+    name: 'Tazas',
+    description: 'Un pequeño ritual, hecho a tu manera.',
+    image: 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Taza de cerámica blanca sobre una mesa clara',
+    label: 'Para todos los días',
+  },
+  {
+    id: 'remeras',
+    name: 'Remeras',
+    description: 'Diseños que hablan de vos.',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Remera blanca de algodón cuidadosamente doblada',
+    label: 'Tu estilo',
+  },
+  {
+    id: 'bolsas',
+    name: 'Bolsas',
+    description: 'Llevá tus ideas con vos.',
+    image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Bolso de diseño apoyado en un fondo neutro',
+    label: 'Prácticas y únicas',
+  },
+  {
+    id: 'papeleria',
+    name: 'Agendas y cuadernos',
+    description: 'Un lugar lindo para tus próximas ideas.',
+    image: 'https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Cuaderno abierto junto a materiales de escritura',
+    label: 'Ideas en papel',
+  },
+  {
+    id: 'botellas',
+    name: 'Botellas y termos',
+    description: 'Tus colores favoritos, a todas partes.',
+    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Botella reutilizable para acompañar cada día',
+    label: 'Siempre cerca',
+  },
+  {
+    id: 'almohadones',
+    name: 'Almohadones',
+    description: 'Detalles suaves para hacer hogar.',
+    image: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Almohadón decorativo sobre un sillón',
+    label: 'Un toque de hogar',
+  },
+  {
+    id: 'regalos',
+    name: 'Regalos personalizados',
+    description: 'Para sorprender con algo que sí importa.',
+    image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=720&q=82',
+    imageAlt: 'Regalo envuelto con cuidado y una cinta decorativa',
+    label: 'Hecho para alguien',
+  },
+];

@@ -1,0 +1,32 @@
+<section class="gallery section-pad" id="galeria" aria-labelledby="gallery-title">
+  <div class="gallery-heading">
+    <div>
+      <p class="eyebrow"><span class="eyebrow-line"></span> UN VISTAZO A NUESTRO MUNDO</p>
+      <h2 id="gallery-title">Ideas que ya<br><em>tomaron forma.</em></h2>
+    </div>
+    <p>Un poquito de lo que hacemos con mucho cuidado, detalle y amor por el color.</p>
+  </div>
+  <div class="gallery-filters" role="group" aria-label="Filtrar trabajos por categoría">
+    @for (category of categories; track category) {
+      <button type="button" [class.is-active]="activeCategory() === category" [attr.aria-pressed]="activeCategory() === category" (click)="setCategory(category)">{{ category }}</button>
+    }
+  </div>
+  <div class="gallery-grid">
+    @for (item of visibleItems; track item.id) {
+      <button class="gallery-card" [class]="'gallery-card shape-' + item.shape" type="button" (click)="openLightbox(item)" [attr.aria-label]="'Ampliar foto: ' + item.title">
+        <img [src]="item.image" [alt]="item.imageAlt" loading="lazy" decoding="async">
+        <span class="gallery-overlay"><span><small>{{ item.category }}</small><strong>{{ item.title }}</strong></span><span class="gallery-zoom" aria-hidden="true">↗</span></span>
+      </button>
+    }
+  </div>
+
+  @if (selectedItem(); as item) {
+    <div class="lightbox" role="presentation" (click)="closeLightbox()">
+      <div class="lightbox-panel" role="dialog" aria-modal="true" [attr.aria-label]="item.title" (click)="$event.stopPropagation()">
+        <button type="button" class="lightbox-close" aria-label="Cerrar imagen ampliada" (click)="closeLightbox()">×</button>
+        <img [src]="item.image" [alt]="item.imageAlt">
+        <div class="lightbox-caption"><span>{{ item.category }}</span><strong>{{ item.title }}</strong></div>
+      </div>
+    </div>
+  }
+</section>
